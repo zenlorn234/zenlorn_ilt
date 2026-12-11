@@ -1,0 +1,21 @@
+body {
+  color:white;
+  background-color:black;
+}
+
+.page {
+  display: none;
+}
+
+.page.active {
+  display: block;
+}
+
+button {
+  background: white;
+  color: black;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  margin: 10px;
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <tittle>Hello</tittle>
+
+<!-- Connect CSS -->
+<link rel="stylesheet" href="sheet.css">
+</head>
+
+<body>
+
+  <!-- Connect JavaScript -->
+
+<script src="style.js"></script>
+  
+<!-- HOME PAGE -->
+<div class="page active" id="home">
+
+  <h1>Welcome Home</h1>
+
+  <p>This is my home page.</p>
+
+  <button onclick="openPage('page1')">
+    Open Page 1
+  </button>
+
+  <button onclick="openPage('page2')">
+    Open Page 2
+  </button>
+
+</div>
+
+
+<!-- PAGE 1 -->
+<div class="page" id="page1">
+
+  <h1>Welcome to Page 1</h1>
+
+  <p>This is my first hidden page.</p>
+
+  <button onclick="openPage('home')">
+    Back Home
+  </button>
+
+</div>
+
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+
+  <h1>Welcome to Page 2</h1>
+
+  <p>This is my second hidden page.</p>
+
+  <button onclick="openPage('home')">
+    Back Home
+  </button>
+
+</div>
+</body>
